@@ -37,7 +37,7 @@ public class HospitalPatientManagement {
 
         int n = sc.nextInt();
 
-        // Add patients
+        
         for (int i = 0; i < n; i++) {
 
             int id = sc.nextInt();
@@ -48,7 +48,7 @@ public class HospitalPatientManagement {
             patients.add(p);
         }
 
-        // Search patient
+        
         int searchId = sc.nextInt();
 
         boolean found = false;
@@ -67,7 +67,7 @@ public class HospitalPatientManagement {
             System.out.println("Patient Not Found: " + searchId);
         }
 
-        // Update patient age
+   
         int updateId = sc.nextInt();
         int newAge = sc.nextInt();
 
@@ -83,7 +83,7 @@ public class HospitalPatientManagement {
             }
         }
 
-        // Remove patient
+     
         int removeId = sc.nextInt();
 
         for (int i = 0; i < patients.size(); i++) {
@@ -95,7 +95,7 @@ public class HospitalPatientManagement {
             }
         }
 
-        // Display remaining patients
+ 
         System.out.println("Final Patient List:");
 
         for (Patient p : patients) {
