@@ -5,7 +5,7 @@ public class LoanPayment{
 
     static int calculateTotal(int payment, int months) {
 
-        if(months == 0) {
+        if(months==0){
             return 0;
         }
 
