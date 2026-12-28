@@ -2,7 +2,7 @@
 
 📌 About This Repository
 
-This repository contains 20 Java programming problems completed as part of my Java learning and assessment practice.
+This repository contains Java programming problems completed as part of my Java learning and assessment practice.
 
 The programs cover fundamental Java concepts, problem-solving techniques, Object-Oriented Programming (OOP), recursion, and Java Collections.
 
@@ -31,7 +31,7 @@ The programs cover fundamental Java concepts, problem-solving techniques, Object
 
 💡 Learning Outcomes
 
-Through these 20 programs, I practised:
+Through these programs, I practised:
 - Developing logical thinking and problem-solving skills.
 - Applying OOP concepts to real-world scenarios.
 - Understanding recursion and collection handling.
