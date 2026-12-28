@@ -1,15 +1,15 @@
 
 import java.util.Scanner;
 
-public class LoanPayment {
+public class LoanPayment{
 
     static int calculateTotal(int payment, int months) {
 
-        if (months == 0) {
+        if(months == 0) {
             return 0;
         }
 
-        return payment + calculateTotal(payment, months - 1);
+        return payment+ calculateTotal(payment, months - 1);
     }
 
     public static void main(String[] args) {
